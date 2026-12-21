@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<title>Economics Dashboard - Contas Nacionais de Portugal</title>
+<style>
+body { font-family: Arial, Helvetica, sans-serif; max-width: 980px; margin: 30px auto;
+       padding: 0 16px; color: #222; line-height: 1.5; }
+h1 { border-bottom: 3px solid #1f5fa8; padding-bottom: 6px; }
+h2 { color: #1f5fa8; margin-top: 36px; }
+img { max-width: 100%; border: 1px solid #ccc; }
+table { border-collapse: collapse; font-size: 13px; margin: 12px 0; }
+th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: right; }
+th { background: #eef3fa; }
+.tabela-larga { overflow-x: auto; }
+.nota { color: #555; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Economics Dashboard - Contas Nacionais de Portugal</h1>
+<p class="nota">Fonte dos dados: Banco de Portugal, BPstat (https://bpstat.bportugal.pt). Valores em milhões de euros.</p>
+<h2>Evolução do PIB anual (2014-2025)</h2>
+<p>Entre 2014 e 2025, o PIB a preços correntes passou de 173 187 para 308 538 milhões de euros (+78.2%), e o PIB em volume encadeado de 197 299 para 249 859 (+26.6%). A diferença entre as duas curvas mostra o efeito dos preços: a curva a preços correntes inclui a inflação. As duas séries só são comparáveis em crescimento, não em nível, porque o volume encadeado é expresso a preços de um ano de referência.</p>
+<p><img src="pib_anual_2014_2025.png" alt="Evolução do PIB anual (2014-2025)"></p>
+<div class="tabela-larga"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rotulo</th>
+      <th>PIB (anual, preços correntes)</th>
+      <th>PIB (anual, volume encadeado)</th>
+    </tr>
+    <tr>
+      <th>Período</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2014-12-31</th>
+      <td>173186.66</td>
+      <td>197299.48</td>
+    </tr>
+    <tr>
+      <th>2015-12-31</th>
+      <td>179392.71</td>
+      <td>200436.15</td>
+    </tr>
+    <tr>
+      <th>2016-12-31</th>
+      <td>186380.75</td>
+      <td>204453.17</td>
+    </tr>
+    <tr>
+      <th>2017-12-31</th>
+      <td>195509.14</td>
+      <td>211230.22</td>
+    </tr>
+    <tr>
+      <th>2018-12-31</th>
+      <td>204997.65</td>
+      <td>217453.66</td>
+    </tr>
+    <tr>
+      <th>2019-12-31</th>
+      <td>214489.90</td>
+      <td>223424.26</td>
+    </tr>
+    <tr>
+      <th>2020-12-31</th>
+      <td>201032.70</td>
+      <td>205093.12</td>
+    </tr>
+    <tr>
+      <th>2021-12-31</th>
+      <td>216493.74</td>
+      <td>216493.74</td>
+    </tr>
+    <tr>
+      <th>2022-12-31</th>
+      <td>243957.09</td>
+      <td>231617.65</td>
+    </tr>
+    <tr>
+      <th>2023-12-31</th>
+      <td>270352.62</td>
+      <td>238797.75</td>
+    </tr>
+    <tr>
+      <th>2024-12-31</th>
+      <td>291152.82</td>
+      <td>245239.17</td>
+    </tr>
+    <tr>
+      <th>2025-12-31</th>
+      <td>308538.23</td>
+      <td>249859.40</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Crescimento anual do PIB (2000-2025)</h2>
+<p>Crescimento médio anual: 3.8% a preços correntes e 1.1% em volume. O PIB em volume teve a maior contração em 2020 (-8.2%) e o maior crescimento em 2022 (7.0%).</p>
+<p><img src="pib_anual_variacao_2000_2025.png" alt="Crescimento anual do PIB (2000-2025)"></p>
+<h2>PIB na ótica da despesa: D = C + I + G + X - M</h2>
+<p>Trimestres analisados: 12 (2023-T4 a 2026-T3). Somando só C + G + I + X - M, a diferença para o PIB oficial vai de -370 a 593 milhões de euros (em média 316 em valor absoluto). Acrescentando a variação de existências (VE), a soma fica muito mais próxima: o resíduo é no máximo 70 milhões de euros (0.08% do PIB). Esse resíduo, pequeno e de evolução regular, não é explicado pelas séries carregadas (possivelmente outros itens das contas nacionais, como as aquisições líquidas de cessões de objetos de valor).</p>
+<p><img src="despesa_componentes.png" alt="PIB na ótica da despesa: D = C + I + G + X - M"></p>
+<div class="tabela-larga"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>C</th>
+      <th>G</th>
+      <th>I</th>
+      <th>X</th>
+      <th>M</th>
+      <th>D = C+G+I+X-M</th>
+      <th>PIB</th>
+      <th>PIB - D</th>
+      <th>VE</th>
+      <th>D + VE</th>
+      <th>Resíduo (PIB - D - VE)</th>
+      <th>Resíduo (% PIB)</th>
+    </tr>
+    <tr>
+      <th>Período</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2023-12-31</th>
+      <td>42393.6</td>
+      <td>11608.6</td>
+      <td>14400.9</td>
+      <td>31971.9</td>
+      <td>31144.4</td>
+      <td>69230.6</td>
+      <td>68997.9</td>
+      <td>-232.7</td>
+      <td>-285.6</td>
+      <td>68945.0</td>
+      <td>52.9</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2024-03-31</th>
+      <td>43003.4</td>
+      <td>11813.0</td>
+      <td>14277.1</td>
+      <td>32858.1</td>
+      <td>30723.2</td>
+      <td>71228.4</td>
+      <td>71198.0</td>
+      <td>-30.4</td>
+      <td>-86.5</td>
+      <td>71141.9</td>
+      <td>56.1</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2024-06-30</th>
+      <td>43820.5</td>
+      <td>12063.0</td>
+      <td>14645.4</td>
+      <td>33301.6</td>
+      <td>31570.0</td>
+      <td>72260.5</td>
+      <td>72149.1</td>
+      <td>-111.4</td>
+      <td>-169.7</td>
+      <td>72090.8</td>
+      <td>58.3</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2024-09-30</th>
+      <td>44367.0</td>
+      <td>12297.0</td>
+      <td>15266.1</td>
+      <td>33294.1</td>
+      <td>32248.9</td>
+      <td>72975.3</td>
+      <td>73305.6</td>
+      <td>330.3</td>
+      <td>269.9</td>
+      <td>73245.2</td>
+      <td>60.4</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2024-12-31</th>
+      <td>45653.4</td>
+      <td>12552.1</td>
+      <td>15416.8</td>
+      <td>33558.6</td>
+      <td>32357.5</td>
+      <td>74823.4</td>
+      <td>74500.1</td>
+      <td>-323.3</td>
+      <td>-385.4</td>
+      <td>74438.0</td>
+      <td>62.1</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2025-03-31</th>
+      <td>46042.2</td>
+      <td>12797.6</td>
+      <td>15306.6</td>
+      <td>33575.7</td>
+      <td>33091.4</td>
+      <td>74630.7</td>
+      <td>75221.7</td>
+      <td>591.0</td>
+      <td>527.6</td>
+      <td>75158.3</td>
+      <td>63.4</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2025-06-30</th>
+      <td>46516.5</td>
+      <td>13036.0</td>
+      <td>15729.5</td>
+      <td>33150.9</td>
+      <td>32372.5</td>
+      <td>76060.4</td>
+      <td>76415.6</td>
+      <td>355.2</td>
+      <td>290.7</td>
+      <td>76351.1</td>
+      <td>64.5</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2025-09-30</th>
+      <td>47436.0</td>
+      <td>13268.0</td>
+      <td>16569.2</td>
+      <td>33563.5</td>
+      <td>33261.9</td>
+      <td>77574.8</td>
+      <td>77914.7</td>
+      <td>339.9</td>
+      <td>274.3</td>
+      <td>77849.1</td>
+      <td>65.6</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2025-12-31</th>
+      <td>48041.4</td>
+      <td>13485.0</td>
+      <td>17108.7</td>
+      <td>33611.7</td>
+      <td>32890.9</td>
+      <td>79355.9</td>
+      <td>78986.2</td>
+      <td>-369.7</td>
+      <td>-436.3</td>
+      <td>78919.6</td>
+      <td>66.6</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2026-03-31</th>
+      <td>48655.9</td>
+      <td>13693.7</td>
+      <td>17701.1</td>
+      <td>34240.5</td>
+      <td>34718.6</td>
+      <td>79572.6</td>
+      <td>80165.2</td>
+      <td>592.6</td>
+      <td>525.0</td>
+      <td>80097.6</td>
+      <td>67.6</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2026-06-30</th>
+      <td>49837.1</td>
+      <td>13891.1</td>
+      <td>17737.4</td>
+      <td>35914.8</td>
+      <td>36484.7</td>
+      <td>80895.7</td>
+      <td>81173.1</td>
+      <td>277.4</td>
+      <td>208.6</td>
+      <td>81104.3</td>
+      <td>68.8</td>
+      <td>0.08</td>
+    </tr>
+    <tr>
+      <th>2026-09-30</th>
+      <td>50415.2</td>
+      <td>14086.9</td>
+      <td>18159.0</td>
+      <td>36272.0</td>
+      <td>36359.2</td>
+      <td>82573.9</td>
+      <td>82811.4</td>
+      <td>237.5</td>
+      <td>167.8</td>
+      <td>82741.7</td>
+      <td>69.7</td>
+      <td>0.08</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Peso de cada componente no PIB</h2>
+<p>Peso médio no PIB: consumo privado 60.9%, consumo público 16.9%, investimento 21.0%, exportações 44.5% e importações 43.5%. O saldo externo (X - M) pesou em média +0.9% do PIB.</p>
+<p><img src="despesa_pesos_medios.png" alt="Peso de cada componente no PIB"></p>
+<div class="tabela-larga"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>C</th>
+      <th>G</th>
+      <th>I</th>
+      <th>X</th>
+      <th>M</th>
+      <th>VE</th>
+    </tr>
+    <tr>
+      <th>Período</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2023-12-31</th>
+      <td>61.44</td>
+      <td>16.82</td>
+      <td>20.87</td>
+      <td>46.34</td>
+      <td>45.14</td>
+      <td>-0.41</td>
+    </tr>
+    <tr>
+      <th>2024-03-31</th>
+      <td>60.40</td>
+      <td>16.59</td>
+      <td>20.05</td>
+      <td>46.15</td>
+      <td>43.15</td>
+      <td>-0.12</td>
+    </tr>
+    <tr>
+      <th>2024-06-30</th>
+      <td>60.74</td>
+      <td>16.72</td>
+      <td>20.30</td>
+      <td>46.16</td>
+      <td>43.76</td>
+      <td>-0.24</td>
+    </tr>
+    <tr>
+      <th>2024-09-30</th>
+      <td>60.52</td>
+      <td>16.77</td>
+      <td>20.83</td>
+      <td>45.42</td>
+      <td>43.99</td>
+      <td>0.37</td>
+    </tr>
+    <tr>
+      <th>2024-12-31</th>
+      <td>61.28</td>
+      <td>16.85</td>
+      <td>20.69</td>
+      <td>45.05</td>
+      <td>43.43</td>
+      <td>-0.52</td>
+    </tr>
+    <tr>
+      <th>2025-03-31</th>
+      <td>61.21</td>
+      <td>17.01</td>
+      <td>20.35</td>
+      <td>44.64</td>
+      <td>43.99</td>
+      <td>0.70</td>
+    </tr>
+    <tr>
+      <th>2025-06-30</th>
+      <td>60.87</td>
+      <td>17.06</td>
+      <td>20.58</td>
+      <td>43.38</td>
+      <td>42.36</td>
+      <td>0.38</td>
+    </tr>
+    <tr>
+      <th>2025-09-30</th>
+      <td>60.88</td>
+      <td>17.03</td>
+      <td>21.27</td>
+      <td>43.08</td>
+      <td>42.69</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>2025-12-31</th>
+      <td>60.82</td>
+      <td>17.07</td>
+      <td>21.66</td>
+      <td>42.55</td>
+      <td>41.64</td>
+      <td>-0.55</td>
+    </tr>
+    <tr>
+      <th>2026-03-31</th>
+      <td>60.69</td>
+      <td>17.08</td>
+      <td>22.08</td>
+      <td>42.71</td>
+      <td>43.31</td>
+      <td>0.65</td>
+    </tr>
+    <tr>
+      <th>2026-06-30</th>
+      <td>61.40</td>
+      <td>17.11</td>
+      <td>21.85</td>
+      <td>44.24</td>
+      <td>44.95</td>
+      <td>0.26</td>
+    </tr>
+    <tr>
+      <th>2026-09-30</th>
+      <td>60.88</td>
+      <td>17.01</td>
+      <td>21.93</td>
+      <td>43.80</td>
+      <td>43.91</td>
+      <td>0.20</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Variação homóloga do PIB e das componentes</h2>
+<p>A variação homóloga compara cada trimestre com o mesmo trimestre do ano anterior. O PIB a preços correntes cresceu em média 6.4% nestes trimestres; o investimento cresceu em média 9.9% e as exportações 3.3%.</p>
+<p><img src="despesa_variacao_homologa.png" alt="Variação homóloga do PIB e das componentes"></p>
+<div class="tabela-larga"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>PIB (trimestral, preços correntes)</th>
+      <th>Consumo privado (C)</th>
+      <th>Consumo público (G)</th>
+      <th>Investimento - FBCF (I)</th>
+      <th>Exportações (X)</th>
+      <th>Importações (M)</th>
+    </tr>
+    <tr>
+      <th>Período</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>2024-12-31</th>
+      <td>7.97</td>
+      <td>7.69</td>
+      <td>8.13</td>
+      <td>7.05</td>
+      <td>4.96</td>
+      <td>3.90</td>
+    </tr>
+    <tr>
+      <th>2025-03-31</th>
+      <td>5.65</td>
+      <td>7.07</td>
+      <td>8.33</td>
+      <td>7.21</td>
+      <td>2.18</td>
+      <td>7.71</td>
+    </tr>
+    <tr>
+      <th>2025-06-30</th>
+      <td>5.91</td>
+      <td>6.15</td>
+      <td>8.07</td>
+      <td>7.40</td>
+      <td>-0.45</td>
+      <td>2.54</td>
+    </tr>
+    <tr>
+      <th>2025-09-30</th>
+      <td>6.29</td>
+      <td>6.92</td>
+      <td>7.90</td>
+      <td>8.54</td>
+      <td>0.81</td>
+      <td>3.14</td>
+    </tr>
+    <tr>
+      <th>2025-12-31</th>
+      <td>6.02</td>
+      <td>5.23</td>
+      <td>7.43</td>
+      <td>10.97</td>
+      <td>0.16</td>
+      <td>1.65</td>
+    </tr>
+    <tr>
+      <th>2026-03-31</th>
+      <td>6.57</td>
+      <td>5.68</td>
+      <td>7.00</td>
+      <td>15.64</td>
+      <td>1.98</td>
+      <td>4.92</td>
+    </tr>
+    <tr>
+      <th>2026-06-30</th>
+      <td>6.23</td>
+      <td>7.14</td>
+      <td>6.56</td>
+      <td>12.77</td>
+      <td>8.34</td>
+      <td>12.70</td>
+    </tr>
+    <tr>
+      <th>2026-09-30</th>
+      <td>6.28</td>
+      <td>6.28</td>
+      <td>6.17</td>
+      <td>9.59</td>
+      <td>8.07</td>
+      <td>9.31</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Estatísticas descritivas das séries</h2>
+<p>Contagem, média, desvio padrão, mínimo, quartis e máximo de cada série carregada.</p>
+<div class="tabela-larga"><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>mean</th>
+      <th>std</th>
+      <th>min</th>
+      <th>25%</th>
+      <th>50%</th>
+      <th>75%</th>
+      <th>max</th>
+    </tr>
+    <tr>
+      <th>Série</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Consumo privado (C)</th>
+      <td>12.0</td>
+      <td>46348.52</td>
+      <td>2625.65</td>
+      <td>42393.60</td>
+      <td>44230.38</td>
+      <td>46279.35</td>
+      <td>48195.02</td>
+      <td>50415.20</td>
+    </tr>
+    <tr>
+      <th>Consumo público (G)</th>
+      <td>12.0</td>
+      <td>12882.67</td>
+      <td>828.94</td>
+      <td>11608.60</td>
+      <td>12238.50</td>
+      <td>12916.80</td>
+      <td>13537.18</td>
+      <td>14086.90</td>
+    </tr>
+    <tr>
+      <th>Exportações (X)</th>
+      <td>12.0</td>
+      <td>33776.12</td>
+      <td>1210.75</td>
+      <td>31971.90</td>
+      <td>33258.30</td>
+      <td>33561.05</td>
+      <td>33768.90</td>
+      <td>36272.00</td>
+    </tr>
+    <tr>
+      <th>Importações (M)</th>
+      <td>12.0</td>
+      <td>33101.93</td>
+      <td>1868.10</td>
+      <td>30723.20</td>
+      <td>32079.18</td>
+      <td>32631.70</td>
+      <td>33626.07</td>
+      <td>36484.70</td>
+    </tr>
+    <tr>
+      <th>Investimento - FBCF (I)</th>
+      <td>12.0</td>
+      <td>16026.48</td>
+      <td>1378.78</td>
+      <td>14277.10</td>
+      <td>15110.92</td>
+      <td>15573.15</td>
+      <td>17256.80</td>
+      <td>18159.00</td>
+    </tr>
+    <tr>
+      <th>PIB (anual, preços correntes)</th>
+      <td>73.0</td>
+      <td>83392.80</td>
+      <td>88913.50</td>
+      <td>328.04</td>
+      <td>1377.04</td>
+      <td>47221.23</td>
+      <td>168538.75</td>
+      <td>308538.23</td>
+    </tr>
+    <tr>
+      <th>PIB (anual, volume encadeado)</th>
+      <td>72.0</td>
+      <td>138949.18</td>
+      <td>65607.76</td>
+      <td>35338.22</td>
+      <td>84491.39</td>
+      <td>144502.03</td>
+      <td>200838.93</td>
+      <td>249859.40</td>
+    </tr>
+    <tr>
+      <th>PIB (trimestral, preços correntes)</th>
+      <td>12.0</td>
+      <td>76069.88</td>
+      <td>4266.53</td>
+      <td>68997.90</td>
+      <td>73016.48</td>
+      <td>75818.65</td>
+      <td>79280.95</td>
+      <td>82811.40</td>
+    </tr>
+    <tr>
+      <th>Variação de existências (VE)</th>
+      <td>21.0</td>
+      <td>145.50</td>
+      <td>331.87</td>
+      <td>-436.30</td>
+      <td>-86.50</td>
+      <td>208.60</td>
+      <td>318.90</td>
+      <td>700.40</td>
+    </tr>
+  </tbody>
+</table></div>
+</body>
+</html>
