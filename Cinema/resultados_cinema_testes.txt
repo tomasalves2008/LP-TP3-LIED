@@ -1,0 +1,135 @@
+======================================================================
+TESTE 1 - Lotação e preço de cada sala (configuração das 5 salas)
+======================================================================
+Sala 1: 8 x 10 = 80 lugares, 7.50 euros
+Sala 2: 10 x 12 = 120 lugares, 8.50 euros
+Sala 3: 6 x 8 = 48 lugares, 6.50 euros
+Sala 4: 12 x 14 = 168 lugares, 9.50 euros
+Sala 5: 5 x 6 = 30 lugares, 12.00 euros
+OK - lotações diferentes por sala e 3 sessões por sala (1338 lugares/dia no Centro)
+
+======================================================================
+TESTE 2 - Reservas (válidas e inválidas)
+======================================================================
+Sala 1, 15h00, fila 1, 4 lugar(es) -> reservado: lugares A a D
+Sala 1, 15h00, fila 1, 6 lugar(es) -> reservado: lugares E a J
+Sala 1, 15h00, fila 1, 1 lugar(es) -> recusado: Não existem lugares consecutivos livres nessa fila.
+Sala 1, 15h00, fila 2, 3 lugar(es) -> reservado: lugares A a C
+Sala 1, 18h00, fila 1, 5 lugar(es) -> reservado: lugares A a E
+Sala 2, 21h00, fila 5, 12 lugar(es) -> reservado: lugares A a L
+Sala 3, 15h00, fila 3, 9 lugar(es) -> recusado: O número de lugares tem de estar entre 1 e 8.
+Sala 3, 15h00, fila 7, 2 lugar(es) -> recusado: Fila inexistente: esta sala tem 6 filas.
+Sala 4, 18h00, fila 10, 14 lugar(es) -> reservado: lugares A a N
+Sala 5, 21h00, fila 1, 6 lugar(es) -> reservado: lugares A a F
+Sala 5, 21h00, fila 1, 1 lugar(es) -> recusado: Não existem lugares consecutivos livres nessa fila.
+Sala 5, 21h00, fila 2, 3 lugar(es) -> reservado: lugares A a C
+OK - todas as reservas tiveram o resultado esperado
+
+======================================================================
+TESTE 3 - Mapas de lugares (sessões independentes na mesma sala)
+======================================================================
+
+Sala 1 - sessão das 15h00 (8 filas x 10 lugares, 7.50 euros por bilhete)
+         A B C D E F G H I J 
+Fila 01: O O O O O O O O O O 
+Fila 02: O O O . . . . . . . 
+Fila 03: . . . . . . . . . . 
+Fila 04: . . . . . . . . . . 
+Fila 05: . . . . . . . . . . 
+Fila 06: . . . . . . . . . . 
+Fila 07: . . . . . . . . . . 
+Fila 08: . . . . . . . . . . 
+
+
+Sala 1 - sessão das 18h00 (8 filas x 10 lugares, 7.50 euros por bilhete)
+         A B C D E F G H I J 
+Fila 01: O O O O O . . . . . 
+Fila 02: . . . . . . . . . . 
+Fila 03: . . . . . . . . . . 
+Fila 04: . . . . . . . . . . 
+Fila 05: . . . . . . . . . . 
+Fila 06: . . . . . . . . . . 
+Fila 07: . . . . . . . . . . 
+Fila 08: . . . . . . . . . . 
+
+OK - a sessão das 21h00 da Sala 1 continua vazia
+
+======================================================================
+TESTE 4 - Ocupação e valor acumulado por sala e para o Centro
+======================================================================
+
+Sala 1: 8 filas x 10 lugares = 80 lugares, 7.50 euros por bilhete
+Sessão      Ocupados   Ocupação       Receita
+---------------------------------------------
+15h00          13/80      16.2%     97.50 EUR
+18h00           5/80       6.2%     37.50 EUR
+21h00           0/80       0.0%      0.00 EUR
+---------------------------------------------
+Total         18/240       7.5%    135.00 EUR
+
+
+Sala 2: 10 filas x 12 lugares = 120 lugares, 8.50 euros por bilhete
+Sessão      Ocupados   Ocupação       Receita
+---------------------------------------------
+15h00          0/120       0.0%      0.00 EUR
+18h00          0/120       0.0%      0.00 EUR
+21h00         12/120      10.0%    102.00 EUR
+---------------------------------------------
+Total         12/360       3.3%    102.00 EUR
+
+
+Sala 3: 6 filas x 8 lugares = 48 lugares, 6.50 euros por bilhete
+Sessão      Ocupados   Ocupação       Receita
+---------------------------------------------
+15h00           0/48       0.0%      0.00 EUR
+18h00           0/48       0.0%      0.00 EUR
+21h00           0/48       0.0%      0.00 EUR
+---------------------------------------------
+Total          0/144       0.0%      0.00 EUR
+
+
+Sala 4: 12 filas x 14 lugares = 168 lugares, 9.50 euros por bilhete
+Sessão      Ocupados   Ocupação       Receita
+---------------------------------------------
+15h00          0/168       0.0%      0.00 EUR
+18h00         14/168       8.3%    133.00 EUR
+21h00          0/168       0.0%      0.00 EUR
+---------------------------------------------
+Total         14/504       2.8%    133.00 EUR
+
+
+Sala 5: 5 filas x 6 lugares = 30 lugares, 12.00 euros por bilhete
+Sessão      Ocupados   Ocupação       Receita
+---------------------------------------------
+15h00           0/30       0.0%      0.00 EUR
+18h00           0/30       0.0%      0.00 EUR
+21h00           9/30      30.0%    108.00 EUR
+---------------------------------------------
+Total           9/90      10.0%    108.00 EUR
+
+
+======================================================================================
+CENTRO COMERCIAL - OCUPAÇÃO E RECEITA
+======================================================================================
+Sala       Preço      15h00      18h00      21h00   Ocupação         Receita
+--------------------------------------------------------------------------------------
+Sala 1      7.50      13/80       5/80       0/80       7.5%      135.00 EUR
+Sala 2      8.50      0/120      0/120     12/120       3.3%      102.00 EUR
+Sala 3      6.50       0/48       0/48       0/48       0.0%        0.00 EUR
+Sala 4      9.50      0/168     14/168      0/168       2.8%      133.00 EUR
+Sala 5     12.00       0/30       0/30       9/30      10.0%      108.00 EUR
+--------------------------------------------------------------------------------------
+TOTAL                                                    4.0%      478.00 EUR
+Lugares ocupados: 53 de 1338 disponíveis ao longo do dia
+
+OK - ocupação e receitas coincidem com os valores calculados à mão
+
+======================================================================
+TESTE 5 - Reconfiguração de salas
+======================================================================
+Sala 1 (já tem bilhetes vendidos): Não é possível: já existem bilhetes vendidos nesta sala.
+Sala 3 (sem bilhetes vendidos)   : Sala 3 reconfigurada: 7 filas x 9 lugares, 7.00 euros.
+Sala 3 com 40 filas              : O número de filas tem de estar entre 1 e 30.
+OK - a configuração só é alterada quando é seguro
+
+Gráfico guardado em grafico_ocupacao.png

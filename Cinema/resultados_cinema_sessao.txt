@@ -1,0 +1,262 @@
+=== CENTRO COMERCIAL - GESTÃO DE SALAS DE CINEMA ===
+5 salas, 3 sessões por sala (15h00, 18h00, 21h00)
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 1
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 1
+  1 - 15h00
+  2 - 18h00
+  3 - 21h00
+Sessão: 1
+
+Sala 1 - sessão das 15h00 (8 filas x 10 lugares, 7.50 euros por bilhete)
+         A B C D E F G H I J 
+Fila 01: . . . . . . . . . . 
+Fila 02: . . . . . . . . . . 
+Fila 03: . . . . . . . . . . 
+Fila 04: . . . . . . . . . . 
+Fila 05: . . . . . . . . . . 
+Fila 06: . . . . . . . . . . 
+Fila 07: . . . . . . . . . . 
+Fila 08: . . . . . . . . . . 
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 2
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 2
+  1 - 15h00
+  2 - 18h00
+  3 - 21h00
+Sessão: 2
+Em que fila (1 a 10)? 3
+Quantos lugares consecutivos (1 a 12)? 4
+Reserva efetuada: Sala 2, sessão das 18h00, Fila 3, lugares A a D. Total a pagar: 34.00 euros.
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 2
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 2
+  1 - 15h00
+  2 - 18h00
+  3 - 21h00
+Sessão: 2
+Em que fila (1 a 10)? 3
+Quantos lugares consecutivos (1 a 12)? 20
+Valor fora do intervalo! Use um número entre 1 e 12.
+Quantos lugares consecutivos (1 a 12)? abc
+Valor inválido! Introduza um número inteiro.
+Quantos lugares consecutivos (1 a 12)? 12
+Reserva não efetuada: Não existem lugares consecutivos livres nessa fila.
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 2
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 2
+  1 - 15h00
+  2 - 18h00
+  3 - 21h00
+Sessão: 2
+Em que fila (1 a 10)? 3
+Quantos lugares consecutivos (1 a 12)? 8
+Reserva efetuada: Sala 2, sessão das 18h00, Fila 3, lugares E a L. Total a pagar: 68.00 euros.
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 1
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 2
+  1 - 15h00
+  2 - 18h00
+  3 - 21h00
+Sessão: 2
+
+Sala 2 - sessão das 18h00 (10 filas x 12 lugares, 8.50 euros por bilhete)
+         A B C D E F G H I J K L 
+Fila 01: . . . . . . . . . . . . 
+Fila 02: . . . . . . . . . . . . 
+Fila 03: O O O O O O O O O O O O 
+Fila 04: . . . . . . . . . . . . 
+Fila 05: . . . . . . . . . . . . 
+Fila 06: . . . . . . . . . . . . 
+Fila 07: . . . . . . . . . . . . 
+Fila 08: . . . . . . . . . . . . 
+Fila 09: . . . . . . . . . . . . 
+Fila 10: . . . . . . . . . . . . 
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 3
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 2
+
+Sala 2: 10 filas x 12 lugares = 120 lugares, 8.50 euros por bilhete
+Sessão      Ocupados   Ocupação       Receita
+---------------------------------------------
+15h00          0/120       0.0%      0.00 EUR
+18h00         12/120      10.0%    102.00 EUR
+21h00          0/120       0.0%      0.00 EUR
+---------------------------------------------
+Total         12/360       3.3%    102.00 EUR
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 5
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 3
+Número de filas (1 a 30): 7
+Lugares por fila (1 a 26): 9
+Preço do bilhete (euros): abc
+O preço do bilhete tem de ser positivo.
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 5
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (6 filas x 8 lugares, 6.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 3
+Número de filas (1 a 30): 7
+Lugares por fila (1 a 26): 9
+Preço do bilhete (euros): 7.5
+Sala 3 reconfigurada: 7 filas x 9 lugares, 7.50 euros.
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 5
+  1 - Sala 1 (8 filas x 10 lugares, 7.50 euros)
+  2 - Sala 2 (10 filas x 12 lugares, 8.50 euros)
+  3 - Sala 3 (7 filas x 9 lugares, 7.50 euros)
+  4 - Sala 4 (12 filas x 14 lugares, 9.50 euros)
+  5 - Sala 5 (5 filas x 6 lugares, 12.00 euros)
+Sala: 2
+Número de filas (1 a 30): 10
+Lugares por fila (1 a 26): 12
+Preço do bilhete (euros): 8.5
+Não é possível: já existem bilhetes vendidos nesta sala.
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 4
+
+======================================================================================
+CENTRO COMERCIAL - OCUPAÇÃO E RECEITA
+======================================================================================
+Sala       Preço      15h00      18h00      21h00   Ocupação         Receita
+--------------------------------------------------------------------------------------
+Sala 1      7.50       0/80       0/80       0/80       0.0%        0.00 EUR
+Sala 2      8.50      0/120     12/120      0/120       3.3%      102.00 EUR
+Sala 3      7.50       0/63       0/63       0/63       0.0%        0.00 EUR
+Sala 4      9.50      0/168      0/168      0/168       0.0%        0.00 EUR
+Sala 5     12.00       0/30       0/30       0/30       0.0%        0.00 EUR
+--------------------------------------------------------------------------------------
+TOTAL                                                    0.9%      102.00 EUR
+Lugares ocupados: 12 de 1383 disponíveis ao longo do dia
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 9
+Opção inválida!
+
+1 - Ver estado de ocupação de uma sala/sessão
+2 - Reservar lugares
+3 - Ocupação e receita de uma sala
+4 - Ocupação e receita do Centro Comercial
+5 - Configurar uma sala
+0 - Finalizar
+Escolha uma opção: 0
+
+Processo finalizado. Resumo final:
+
+======================================================================================
+CENTRO COMERCIAL - OCUPAÇÃO E RECEITA
+======================================================================================
+Sala       Preço      15h00      18h00      21h00   Ocupação         Receita
+--------------------------------------------------------------------------------------
+Sala 1      7.50       0/80       0/80       0/80       0.0%        0.00 EUR
+Sala 2      8.50      0/120     12/120      0/120       3.3%      102.00 EUR
+Sala 3      7.50       0/63       0/63       0/63       0.0%        0.00 EUR
+Sala 4      9.50      0/168      0/168      0/168       0.0%        0.00 EUR
+Sala 5     12.00       0/30       0/30       0/30       0.0%        0.00 EUR
+--------------------------------------------------------------------------------------
+TOTAL                                                    0.9%      102.00 EUR
+Lugares ocupados: 12 de 1383 disponíveis ao longo do dia
+
