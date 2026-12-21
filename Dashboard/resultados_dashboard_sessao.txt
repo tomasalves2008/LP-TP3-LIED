@@ -1,0 +1,239 @@
+=== ECONOMICS DASHBOARD - Banco de Portugal (BPstat) ===
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 3
+Ainda não há dados! Carregue primeiro um ficheiro (opção 1).
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 1
+Caminho do ficheiro CSV: dados/obs-20261221114533.csv
+Ficheiro carregado: 2 série(s), 145 observações.
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 1
+Caminho do ficheiro CSV: dados/obs-20261221113133.csv
+Ficheiro carregado: 6 série(s), 72 observações.
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 1
+Caminho do ficheiro CSV: dados/obs-20261221115306.csv
+Ficheiro carregado: 1 série(s), 21 observações.
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 1
+Caminho do ficheiro CSV: nao_existe.csv
+Ficheiro não encontrado!
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 1
+Caminho do ficheiro CSV: saida/despesa_pesos.csv
+Erro: O ficheiro não tem o formato BPstat esperado. Colunas em falta: # Série, Designação da série (PT), Unidade de Medida, Período de referência, Valor
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 2
+
+  1 - Consumo privado (C)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  2 - Consumo público (G)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  3 - Exportações (X)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  4 - Importações (M)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  5 - Investimento - FBCF (I)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  6 - PIB (anual, preços correntes)  [anual, 1953-12-31 a 2025-12-31, 73 obs.]
+  7 - PIB (anual, volume encadeado)  [anual, 1954-12-31 a 2025-12-31, 72 obs.]
+  8 - PIB (trimestral, preços correntes)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  9 - Variação de existências (VE)  [trimestral, 2021-09-30 a 2026-09-30, 21 obs.]
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 3
+
+  1 - Consumo privado (C)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  2 - Consumo público (G)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  3 - Exportações (X)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  4 - Importações (M)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  5 - Investimento - FBCF (I)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  6 - PIB (anual, preços correntes)  [anual, 1953-12-31 a 2025-12-31, 73 obs.]
+  7 - PIB (anual, volume encadeado)  [anual, 1954-12-31 a 2025-12-31, 72 obs.]
+  8 - PIB (trimestral, preços correntes)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  9 - Variação de existências (VE)  [trimestral, 2021-09-30 a 2026-09-30, 21 obs.]
+
+Séries a analisar (números separados por vírgulas): x
+Entrada inválida! Escreva números entre 1 e 9 separados por vírgulas.
+Séries a analisar (números separados por vírgulas): 99
+Entrada inválida! Escreva números entre 1 e 9 separados por vírgulas.
+Séries a analisar (números separados por vírgulas): 2,3
+Início (AAAA ou AAAA-MM-DD; Enter = desde o princípio): abc
+Fim (AAAA ou AAAA-MM-DD; Enter = até ao fim): 
+Data inválida!
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 3
+
+  1 - Consumo privado (C)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  2 - Consumo público (G)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  3 - Exportações (X)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  4 - Importações (M)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  5 - Investimento - FBCF (I)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  6 - PIB (anual, preços correntes)  [anual, 1953-12-31 a 2025-12-31, 73 obs.]
+  7 - PIB (anual, volume encadeado)  [anual, 1954-12-31 a 2025-12-31, 72 obs.]
+  8 - PIB (trimestral, preços correntes)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  9 - Variação de existências (VE)  [trimestral, 2021-09-30 a 2026-09-30, 21 obs.]
+
+Séries a analisar (números separados por vírgulas): 8
+Início (AAAA ou AAAA-MM-DD; Enter = desde o princípio): 
+Fim (AAAA ou AAAA-MM-DD; Enter = até ao fim): 
+Análise: 1 - valores | 2 - variação homóloga (%): 2
+Gráfico: 1 - linhas | 2 - barras: 2
+Nome base dos ficheiros de saída (Enter = 'grafico'): demo_pib_trimestral_variacao
+
+Gráfico guardado em saida/demo_pib_trimestral_variacao.png
+CSV filtrado guardado em saida/demo_pib_trimestral_variacao.csv (8 linhas, 1 série(s))
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 3
+
+  1 - Consumo privado (C)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  2 - Consumo público (G)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  3 - Exportações (X)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  4 - Importações (M)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  5 - Investimento - FBCF (I)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  6 - PIB (anual, preços correntes)  [anual, 1953-12-31 a 2025-12-31, 73 obs.]
+  7 - PIB (anual, volume encadeado)  [anual, 1954-12-31 a 2025-12-31, 72 obs.]
+  8 - PIB (trimestral, preços correntes)  [trimestral, 2023-12-31 a 2026-09-30, 12 obs.]
+  9 - Variação de existências (VE)  [trimestral, 2021-09-30 a 2026-09-30, 21 obs.]
+
+Séries a analisar (números separados por vírgulas): 6,7
+Início (AAAA ou AAAA-MM-DD; Enter = desde o princípio): 2000
+Fim (AAAA ou AAAA-MM-DD; Enter = até ao fim): 2025
+Análise: 1 - valores | 2 - variação homóloga (%): 1
+Gráfico: 1 - linhas | 2 - barras: 1
+Nome base dos ficheiros de saída (Enter = 'grafico'): demo_pib_anual_2000_2025
+
+Gráfico guardado em saida/demo_pib_anual_2000_2025.png
+CSV filtrado guardado em saida/demo_pib_anual_2000_2025.csv (26 linhas, 2 série(s))
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 4
+
+PIB na ótica da despesa (milhões de euros, preços correntes):
+
+                  C        G        I        X        M  D = C+G+I+X-M      PIB  PIB - D     VE   D + VE  Resíduo (PIB - D - VE)  Resíduo (% PIB)
+Período                                                                                                                                          
+2023-12-31  42393.6  11608.6  14400.9  31971.9  31144.4        69230.6  68997.9   -232.7 -285.6  68945.0                    52.9             0.08
+2024-03-31  43003.4  11813.0  14277.1  32858.1  30723.2        71228.4  71198.0    -30.4  -86.5  71141.9                    56.1             0.08
+2024-06-30  43820.5  12063.0  14645.4  33301.6  31570.0        72260.5  72149.1   -111.4 -169.7  72090.8                    58.3             0.08
+2024-09-30  44367.0  12297.0  15266.1  33294.1  32248.9        72975.3  73305.6    330.3  269.9  73245.2                    60.4             0.08
+2024-12-31  45653.4  12552.1  15416.8  33558.6  32357.5        74823.4  74500.1   -323.3 -385.4  74438.0                    62.1             0.08
+2025-03-31  46042.2  12797.6  15306.6  33575.7  33091.4        74630.7  75221.7    591.0  527.6  75158.3                    63.4             0.08
+2025-06-30  46516.5  13036.0  15729.5  33150.9  32372.5        76060.4  76415.6    355.2  290.7  76351.1                    64.5             0.08
+2025-09-30  47436.0  13268.0  16569.2  33563.5  33261.9        77574.8  77914.7    339.9  274.3  77849.1                    65.6             0.08
+2025-12-31  48041.4  13485.0  17108.7  33611.7  32890.9        79355.9  78986.2   -369.7 -436.3  78919.6                    66.6             0.08
+2026-03-31  48655.9  13693.7  17701.1  34240.5  34718.6        79572.6  80165.2    592.6  525.0  80097.6                    67.6             0.08
+2026-06-30  49837.1  13891.1  17737.4  35914.8  36484.7        80895.7  81173.1    277.4  208.6  81104.3                    68.8             0.08
+2026-09-30  50415.2  14086.9  18159.0  36272.0  36359.2        82573.9  82811.4    237.5  167.8  82741.7                    69.7             0.08
+
+Peso médio no PIB (%):
+C     60.9
+G     16.9
+I     21.0
+X     44.5
+M     43.5
+VE     0.1
+
+Ficheiros guardados em 'saida': despesa_componentes.png, despesa_pesos_medios.png, despesa_trimestral.csv, despesa_pesos.csv
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 5
+Ficheiros gerados na pasta 'saida':
+  - dashboard.html
+  - demo_pib_anual_2000_2025.csv
+  - demo_pib_anual_2000_2025.png
+  - demo_pib_trimestral_variacao.csv
+  - demo_pib_trimestral_variacao.png
+  - despesa_componentes.png
+  - despesa_pesos.csv
+  - despesa_pesos_medios.png
+  - despesa_trimestral.csv
+  - despesa_variacao_homologa.csv
+  - despesa_variacao_homologa.png
+  - estatisticas_series.csv
+  - pib_anual_2014_2025.csv
+  - pib_anual_2014_2025.png
+  - pib_anual_variacao_2000_2025.csv
+  - pib_anual_variacao_2000_2025.png
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 9
+Opção inválida!
+
+1 - Carregar ficheiro CSV
+2 - Listar séries carregadas
+3 - Criar gráfico (PNG) e CSV filtrado
+4 - Análise do PIB pela ótica da despesa
+5 - Gerar tudo (PNG, CSV e página HTML)
+0 - Sair
+Escolha uma opção: 0
+Até à próxima!
