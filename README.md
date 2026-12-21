@@ -3,7 +3,7 @@
 Licenciatura em Informática e Economia dos Dados (LIED) - ISEL / ISCAL
 Unidade curricular: Laboratório de Programação (LP)
 
-**Grupo:**
+**Grupo:15**
 - Diogo Silva - nº 55322
 - Tomás Alves - nº 55326
 
