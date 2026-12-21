@@ -1,0 +1,233 @@
+=== JOGO DO GALO 2.0 ===
+O jogador X começa sempre!
+
+1 - Humano (O) contra Computador (X)
+2 - Computador contra Computador
+3 - Humano contra Humano
+0 - Sair
+Escolha uma opção: 1
+
+  0   1   2
+0   |   |  
+  ---------
+1   |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 0, coluna 0
+
+  0   1   2
+0 X |   |  
+  ---------
+1   |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador O
+Linha (0, 1 ou 2): a
+Valor inválido! Introduza números inteiros.
+Linha (0, 1 ou 2): 0
+Coluna (0, 1 ou 2): 0
+Posição já ocupada! Tente novamente.
+Linha (0, 1 ou 2): 5
+Coluna (0, 1 ou 2): 1
+Posição inválida! Use apenas 0, 1 ou 2.
+Linha (0, 1 ou 2): 0
+Coluna (0, 1 ou 2): 1
+
+  0   1   2
+0 X | O |  
+  ---------
+1   |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 1, coluna 0
+
+  0   1   2
+0 X | O |  
+  ---------
+1 X |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador O
+Linha (0, 1 ou 2): 2
+Coluna (0, 1 ou 2): 2
+
+  0   1   2
+0 X | O |  
+  ---------
+1 X |   |  
+  ---------
+2   |   | O
+
+É a vez do jogador X
+O computador (X) joga na linha 2, coluna 0
+
+  0   1   2
+0 X | O |  
+  ---------
+1 X |   |  
+  ---------
+2 X |   | O
+
+Parabéns! O jogador X ganhou!
+
+========== SCORE ==========
+Vitórias do Jogador X : 1
+Vitórias do Jogador O : 0
+Empates               : 0
+===========================
+
+1 - Humano (O) contra Computador (X)
+2 - Computador contra Computador
+3 - Humano contra Humano
+0 - Sair
+Escolha uma opção: 9
+Opção inválida!
+
+1 - Humano (O) contra Computador (X)
+2 - Computador contra Computador
+3 - Humano contra Humano
+0 - Sair
+Escolha uma opção: 1
+
+  0   1   2
+0   |   |  
+  ---------
+1   |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 0, coluna 0
+
+  0   1   2
+0 X |   |  
+  ---------
+1   |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador O
+Linha (0, 1 ou 2): 1
+Coluna (0, 1 ou 2): 1
+
+  0   1   2
+0 X |   |  
+  ---------
+1   | O |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 0, coluna 1
+
+  0   1   2
+0 X | X |  
+  ---------
+1   | O |  
+  ---------
+2   |   |  
+
+É a vez do jogador O
+Linha (0, 1 ou 2): 0
+Coluna (0, 1 ou 2): 2
+
+  0   1   2
+0 X | X | O
+  ---------
+1   | O |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 2, coluna 0
+
+  0   1   2
+0 X | X | O
+  ---------
+1   | O |  
+  ---------
+2 X |   |  
+
+É a vez do jogador O
+Linha (0, 1 ou 2): 1
+Coluna (0, 1 ou 2): 0
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O |  
+  ---------
+2 X |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 1, coluna 2
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O | X
+  ---------
+2 X |   |  
+
+É a vez do jogador O
+Linha (0, 1 ou 2): 2
+Coluna (0, 1 ou 2): 1
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O | X
+  ---------
+2 X | O |  
+
+É a vez do jogador X
+O computador (X) joga na linha 2, coluna 2
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O | X
+  ---------
+2 X | O | X
+
+Empate! O tabuleiro está cheio.
+
+========== SCORE ==========
+Vitórias do Jogador X : 1
+Vitórias do Jogador O : 0
+Empates               : 1
+===========================
+
+1 - Humano (O) contra Computador (X)
+2 - Computador contra Computador
+3 - Humano contra Humano
+0 - Sair
+Escolha uma opção: 2
+Quantas partidas (1 a 100)? 50
+
+========== SCORE ==========
+Vitórias do Jogador X : 1
+Vitórias do Jogador O : 0
+Empates               : 51
+===========================
+
+1 - Humano (O) contra Computador (X)
+2 - Computador contra Computador
+3 - Humano contra Humano
+0 - Sair
+Escolha uma opção: 0
+
+Obrigado por jogarem!
+
+========== SCORE ==========
+Vitórias do Jogador X : 1
+Vitórias do Jogador O : 0
+Empates               : 51
+===========================
+

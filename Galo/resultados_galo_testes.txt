@@ -1,0 +1,137 @@
+============================================================
+1. CUSTO DO ALGORITMO MINIMAX (tabuleiro vazio)
+============================================================
+Melhor jogada inicial de X : linha 0, coluna 0
+Valor da posição inicial   : 0  (0 = empate com jogo perfeito)
+Tempo de cálculo           : 0.026 segundos
+Situações guardadas na memória: 5477
+
+============================================================
+2. COMPUTADOR CONTRA COMPUTADOR (uma partida)
+============================================================
+
+  0   1   2
+0   |   |  
+  ---------
+1   |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 0, coluna 0
+
+  0   1   2
+0 X |   |  
+  ---------
+1   |   |  
+  ---------
+2   |   |  
+
+É a vez do jogador O
+O computador (O) joga na linha 1, coluna 1
+
+  0   1   2
+0 X |   |  
+  ---------
+1   | O |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 0, coluna 1
+
+  0   1   2
+0 X | X |  
+  ---------
+1   | O |  
+  ---------
+2   |   |  
+
+É a vez do jogador O
+O computador (O) joga na linha 0, coluna 2
+
+  0   1   2
+0 X | X | O
+  ---------
+1   | O |  
+  ---------
+2   |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 2, coluna 0
+
+  0   1   2
+0 X | X | O
+  ---------
+1   | O |  
+  ---------
+2 X |   |  
+
+É a vez do jogador O
+O computador (O) joga na linha 1, coluna 0
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O |  
+  ---------
+2 X |   |  
+
+É a vez do jogador X
+O computador (X) joga na linha 1, coluna 2
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O | X
+  ---------
+2 X |   |  
+
+É a vez do jogador O
+O computador (O) joga na linha 2, coluna 1
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O | X
+  ---------
+2 X | O |  
+
+É a vez do jogador X
+O computador (X) joga na linha 2, coluna 2
+
+  0   1   2
+0 X | X | O
+  ---------
+1 O | O | X
+  ---------
+2 X | O | X
+
+Empate! O tabuleiro está cheio.
+Resultado: empate
+
+============================================================
+3. PROVA EXAUSTIVA - o computador nunca perde
+============================================================
+Computador = X contra TODAS as jogadas possíveis de O:
+  partidas possíveis   : 73
+  vitórias do computador (X): 71
+  empates              : 2
+  derrotas do computador: 0
+Computador = O contra TODAS as jogadas possíveis de X:
+  partidas possíveis   : 569
+  vitórias do computador (O): 386
+  empates              : 183
+  derrotas do computador: 0
+
+============================================================
+4. 1000 PARTIDAS CONTRA UM JOGADOR ALEATÓRIO (semente 2026)
+============================================================
+Computador = X: vitórias 994, empates 6, derrotas 0
+Computador = O: vitórias 779, empates 221, derrotas 0
+Referência - aleatório contra aleatório: vitórias de X 578, vitórias de O 301, empates 121
+
+============================================================
+5. 1000 PARTIDAS COMPUTADOR CONTRA COMPUTADOR
+============================================================
+Vitórias de X: 0   Vitórias de O: 0   Empates: 1000
